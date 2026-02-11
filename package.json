@@ -9,9 +9,18 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@emotion/react": "^11",
+    "@emotion/styled": "^11",
+    "@mui/icons-material": "^5",
+    "@mui/material": "^5",
+    "@mui/x-date-pickers": "^6",
+    "@supabase/supabase-js": "^2",
+    "date-fns": "^2",
+    "lucide-react": "^0.352.0",
     "next": "16.1.6",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "triad-ui": "^1.0.0"
   },
   "devDependencies": {
     "@types/node": "^20",
